@@ -53,7 +53,7 @@ On the front panel are buttons and rotary switches that allow the driver to inte
 
 ***
 
-# PCB design with JLCPCB
+## PCB design with JLCPCB
 JLCPCB (https://jlcpcb.com/HAR) is the company we rely on for our electronic boards.
 
 Thanks to their professionalism, care for the process and expertise they can offer us an excellent, reliable and attractive product.
