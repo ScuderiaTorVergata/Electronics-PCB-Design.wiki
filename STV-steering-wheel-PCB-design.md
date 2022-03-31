@@ -14,7 +14,10 @@ This PCB is embedded inside the core of the steering wheel and it hosts many dev
 For this reason its shape it’s customised, so it follows the curves of the external case and it makes the most of the space available.
 
 ![image](https://user-images.githubusercontent.com/50072953/161051256-542806d6-7ff8-4e05-8f84-3ffbf1c6a391.png)
-![image](https://user-images.githubusercontent.com/50072953/161051330-6fa222ae-c2d5-4157-a86b-bb7af97958a0.png)               
+![image](https://user-images.githubusercontent.com/50072953/161051330-6fa222ae-c2d5-4157-a86b-bb7af97958a0.png)  
+ 
+![Immagine](https://user-images.githubusercontent.com/50072953/161051835-8c21ae92-5c9a-4ce1-b78b-e09c69048cfb.png)
+            
 
 This printed circuit board is powered by an ATMega microprocessor and it communicates with the ECU and vehicle using CAN protocol, through a CAN module installed onboard.
 
