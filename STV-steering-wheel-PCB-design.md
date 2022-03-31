@@ -16,8 +16,6 @@ For this reason its shape it’s customised, so it follows the curves of the ext
 ![image](https://user-images.githubusercontent.com/50072953/161040743-7e81702c-5bd2-4007-ad0a-2784f11693c3.png)
 ![image](https://user-images.githubusercontent.com/50072953/161040794-ca729e3f-06ca-409f-9401-7a188d413270.png)                      
 
-
-
 This printed circuit board is powered by an ATMega microprocessor and it communicates with the ECU and vehicle using CAN protocol, through a CAN module installed onboard.
 
 The PCB controls some useful commands for the pilot: 
