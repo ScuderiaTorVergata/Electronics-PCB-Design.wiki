@@ -13,7 +13,8 @@ A total of more than 6 Formula SAE prototypes designed and fabricated, which par
 This PCB is embedded inside the core of the steering wheel and it hosts many device that allow the pilot to have a good control of the vehicle. 
 For this reason its shape it’s customised, so it follows the curves of the external case and it makes the most of the space available.
 
-![image](https://user-images.githubusercontent.com/50072953/161050494-d7bb960e-600e-40c5-9f7b-96b7fe101454.png)
+![Immagine](https://user-images.githubusercontent.com/50072953/161051149-3eccde7e-9310-47a1-bde0-b72e49dba492.png)
+
 ![image](https://user-images.githubusercontent.com/50072953/161050515-bb9ae12d-1066-4e42-bcd9-28715af615af.png)                    
 
 This printed circuit board is powered by an ATMega microprocessor and it communicates with the ECU and vehicle using CAN protocol, through a CAN module installed onboard.
