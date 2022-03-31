@@ -15,7 +15,7 @@ For this reason its shape it’s customised, so it follows the curves of the ext
 
 ![image](https://user-images.githubusercontent.com/50072953/161040743-7e81702c-5bd2-4007-ad0a-2784f11693c3.png)
 ![image](https://user-images.githubusercontent.com/50072953/161040794-ca729e3f-06ca-409f-9401-7a188d413270.png)                      
-` _______________________________  BACKSIDE  ______________________________________________________________   FRONTSIDE _______________________________  `
+
 
 
 This printed circuit board is powered by an ATMega microprocessor and it communicates with the ECU and vehicle using CAN protocol, through a CAN module installed onboard.
@@ -75,3 +75,5 @@ Look forward to your boards "et voilà", and your perfect PCBs will arrive.
 
 We are sending our order to https://jlcpcb.com/HAR right now,
 and we can't wait for the PCBs to arrive so we can mount them on our prototype.
+
+***
