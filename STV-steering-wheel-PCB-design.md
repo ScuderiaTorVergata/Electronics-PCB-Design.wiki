@@ -1,5 +1,3 @@
-# STV steering wheel PCB design
-
 ***
 
 ## Background:
