@@ -64,6 +64,9 @@ To use their services, all you have to do is go to https://jlcpcb.com/HAR and up
 
 Once this is done, select all the configurations you prefer from those possible.
 
+For our prototype, we also asked JLCPCB to produce a stencil in order to position the solder paste correctly and to be able to mount our PCB correctly.
+This is an additional service of theirs, along with the possibility to assemble your board for you with all the SMD components in your design.
+
 Save in the shopping cart and order.
 
 Look forward to your boards "et voilà", and your perfect PCBs will arrive.
