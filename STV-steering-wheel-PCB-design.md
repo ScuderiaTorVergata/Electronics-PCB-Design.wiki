@@ -76,7 +76,11 @@ Look forward to your boards "et voilà", and your perfect PCBs will arrive.
 
 ![JLC_2](https://user-images.githubusercontent.com/50072953/161049124-14d3bc95-a844-4b65-9d4a-95d8d0e7f5db.png)
 
-We are sending our order to https://jlcpcb.com/HAR right now,
-and we can't wait for the PCBs to arrive so we can mount them on our prototype.
+For our prototype, we also asked JLCPCB to produce a stencil in order to position the solder paste correctly and to be able to mount our PCB correctly.
+This is an additional service of theirs, along with the possibility to assemble your board for you with all the SMD components in your design.
+
+Save in the shopping cart and order.
+
+Look forward to your boards "et voilà", and your perfect PCBs will arrive.
 
 ***
