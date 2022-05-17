@@ -32,6 +32,9 @@ The four front buttons have different funtions:
 
 Moreover, the PCB is designed for automatic software control of the clutch.
 
+![accorpata](https://user-images.githubusercontent.com/50072953/168772954-33d9ef4a-6ad7-410c-8fb5-956fcc46104a.jpg)
+
+This is the final result of our PCB. Thanks to https://jlcpcb.com/HAR we were able to build our PCB design and test it. JLCPCB provide us with stencil for SMT device, It was very useful to improve production times.
 ***
 
 ## Mechanical Design
