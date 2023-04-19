@@ -14,7 +14,7 @@ It provides on user panels:
 *  +12V -12V +5V -5V +3.3V bipolar connectors for stable power suppling of the DUT.
 *  20x4 LCD display to provide current and power measurements on real time.
 *  1 CAN (Controller Area Network) interface.
-*  1 Push buttons with anti-bounce circuit.
+*  1 Push button with anti-bounce circuit.
 
 ![TS_3D_2023](https://user-images.githubusercontent.com/50072953/233148186-43f76cab-09f5-4817-b126-586080a20214.jpg)
 
