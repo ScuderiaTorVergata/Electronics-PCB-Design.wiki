@@ -13,7 +13,7 @@ This board is used to open the shutdown circuit when hard breaking occurs for mo
 
 The BSPD's purpose is to ensure the safety of the pilot during the driving sessions. This is calculated by comparing the force applied to the brake pedal as well as the throttle body opening. When more than 10% of idle position of throttle body is open the BSPD will open the shutdown circuit and shut down the electronic system of vehicle. The BSPD gets supplied directly from LVMS (Low Voltage Master Switch).
 
-![BSPD_3D_2023](https://user-images.githubusercontent.com/50072953/233141530-f04f28a9-dfa9-47aa-b1bf-6b0a26bab16e.jpg)
+![BSPD_3D_2023](https://user-images.githubusercontent.com/50072953/233142946-74dbfd94-0529-4e94-88f5-f23157870cc2.jpg)
 
 Both brake and position sensor have conditioning circuit in order to set the trigger correctly. Brake sensor can measure up to 250 bar into brake system of vehicle. Position sensor is doubly redundant so that it can work also in case of failure.
 
