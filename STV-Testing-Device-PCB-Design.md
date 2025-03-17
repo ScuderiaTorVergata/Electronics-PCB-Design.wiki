@@ -28,4 +28,4 @@ JLCPCB's website (https://jlcpcb.com/) offers a service that allows users to upl
 
 One of their standout features is that users can include a pcb stencil in their order and configure it on the website (https://jlcpcb.com/).
 
-Thanks to JLCPCB who made the PCBs for us. They also provide us a stencil for SMT device that help us to solder
+Thanks to JLCPCB who made the PCBs for us: they also provide us a stencil for SMT device that help us to solder
